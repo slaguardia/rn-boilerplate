@@ -1,4 +1,4 @@
-import { ScrollView, ScrollViewProps } from 'react-native';
+import { ScrollView, type ScrollViewProps } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 interface ScreenScrollViewProps extends ScrollViewProps {

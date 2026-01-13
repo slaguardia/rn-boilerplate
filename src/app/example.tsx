@@ -1,8 +1,8 @@
 import { View, useColorScheme } from 'react-native';
 import { Stack } from 'expo-router';
-import { Button, Card, Text } from 'heroui-native';
+import { Button, Card } from 'heroui-native';
 import { Heart, Star, Zap } from 'lucide-react-native';
-import { ScreenScrollView } from '@/components/ScreenScrollView';
+import { AppText, ScreenScrollView } from '@/components';
 
 export default function ExampleScreen() {
   const colorScheme = useColorScheme();
@@ -14,36 +14,36 @@ export default function ExampleScreen() {
       <Stack.Screen options={{ title: 'Example' }} />
 
       <View className="p-4 gap-4">
-        <Text className="text-xl font-semibold text-zinc-900 dark:text-zinc-100">
+        <AppText className="text-xl font-semibold text-zinc-900 dark:text-zinc-100">
           UI Components
-        </Text>
+        </AppText>
 
         {/* Button variants */}
         <Card className="p-4 bg-white dark:bg-zinc-800 gap-3">
-          <Text className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
+          <AppText className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
             Buttons
-          </Text>
+          </AppText>
           <View className="flex-row gap-2 flex-wrap">
             <Button>
-              <Text>Primary</Text>
+              <AppText>Primary</AppText>
             </Button>
             <Button variant="secondary">
-              <Text>Secondary</Text>
+              <AppText>Secondary</AppText>
             </Button>
-            <Button variant="outline">
-              <Text>Outline</Text>
+            <Button variant="tertiary">
+              <AppText>Tertiary</AppText>
             </Button>
             <Button variant="ghost">
-              <Text>Ghost</Text>
+              <AppText>Ghost</AppText>
             </Button>
           </View>
         </Card>
 
         {/* Icons */}
         <Card className="p-4 bg-white dark:bg-zinc-800 gap-3">
-          <Text className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
+          <AppText className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
             Icons (Lucide)
-          </Text>
+          </AppText>
           <View className="flex-row gap-4 items-center">
             <Heart size={24} color={iconColor} />
             <Star size={24} color={iconColor} />
@@ -53,12 +53,12 @@ export default function ExampleScreen() {
 
         {/* Dark mode */}
         <Card className="p-4 bg-white dark:bg-zinc-800 gap-2">
-          <Text className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
+          <AppText className="text-sm font-medium text-zinc-500 dark:text-zinc-400">
             Color Scheme
-          </Text>
-          <Text className="text-zinc-900 dark:text-zinc-100">
+          </AppText>
+          <AppText className="text-zinc-900 dark:text-zinc-100">
             Current: {isDark ? 'Dark' : 'Light'}
-          </Text>
+          </AppText>
         </Card>
       </View>
     </ScreenScrollView>
